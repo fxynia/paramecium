@@ -1,6 +1,6 @@
 # learning —— 前 14 天的练习
 
-课程表见 `../docs/学习路线.md`，练习单在 `day01.md`、`day02.md`……
+课程表见 `../docs/学习路线.md`，练习单在 `day00.md`（Python 基础）、`day01.md`（数组即世界）……
 
 - 脚本自己写：`learning/dNN/exNN_*.py`
 - 图统一存 `learning/figs/dNN_exNN_*.png`（提交进 git，作为留档证据）
