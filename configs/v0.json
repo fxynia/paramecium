@@ -1,0 +1,65 @@
+{
+  "_说明": "v0 参数模板。数值是起点，不是定稿：先在 M0 里跑通，再按实验结果调；所有可调参数集中在这里，代码里不写死。",
+  "seed": 0,
+  "world": {
+    "grid": 128,
+    "size": [64.0, 64.0],
+    "dt": 0.1,
+    "diffusion_D": 0.05,
+    "decay_lambda": 0.01,
+    "noise_sigma": 0.0,
+    "boundary": "reflect",
+    "sources": {
+      "count": 8,
+      "gauss_sigma": 2.0,
+      "initial_amount": [1.0, 3.0],
+      "lifetime_steps": [1000, 3000],
+      "regen_rate": 0.0
+    },
+    "obstacles": {
+      "count": 0,
+      "kinds": ["circle", "segment"]
+    }
+  },
+  "body": {
+    "act_every_k_steps": 1,
+    "max_speed": 1.0,
+    "max_turn_rad": 0.3,
+    "energy_max": 100.0,
+    "alpha_absorb": 1.0,
+    "beta_speed": 0.1,
+    "gamma_turn": 0.1,
+    "delta_upkeep": 0.01,
+    "epsilon_edit": 1.0,
+    "max_age_steps": null
+  },
+  "genome": {
+    "n_inputs": 7,
+    "n_hidden": 8,
+    "n_outputs": 5,
+    "activation_set": ["tanh", "relu", "sigmoid"],
+    "edit_operators": [
+      "weight_jitter",
+      "bias_jitter",
+      "add_hidden",
+      "remove_hidden",
+      "add_connection",
+      "remove_connection",
+      "switch_activation"
+    ],
+    "edit_cooldown_steps": 50
+  },
+  "outer_loop": {
+    "population": 20,
+    "elite": 5,
+    "min_repro_age_steps": 500,
+    "repro_energy": 80.0,
+    "mutation_scale": 0.05,
+    "generation_steps": 2000
+  },
+  "logging": {
+    "runs_dir": "runs",
+    "flush_every": 1,
+    "events": ["action", "edit", "result"]
+  }
+}

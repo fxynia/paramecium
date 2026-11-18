@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 环境（make setup 可重建）
+.venv/
+
+# 实验输出：默认不入库。要留档的实验，把摘要/图复制到 docs/results/ 再提交
+runs/*
+!runs/.gitkeep
+
+# 临时与编辑器
+*.log
+*.tmp
+.vscode/
+.idea/
+.DS_Store
