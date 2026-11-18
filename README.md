@@ -26,6 +26,8 @@ make test     # pytest
 
 ```
 docs/PLAN.md   计划书冻结版（里程碑 M0–M5、预注册指标、纪律）
+docs/学习路线.md 14 天课程表（L1–L8，对应 PLAN 附录 A5）
+learning/      每天的练习单（day01.md …）与练习脚本/图
 configs/       参数模板（v0.json；可调参数集中在此，不写死在代码里）
 paramecium/    包本体——代码从这里开始写
 tests/         pytest
@@ -35,6 +37,7 @@ NOTES.md       实验记录：冻结选择、卡点、每周复盘
 
 ## 起步顺序（对应 PLAN 附录 C）
 
+0. **零基础先做** `learning/day01.md` 的 10 个练习（1–2 天，课程表见 `docs/学习路线.md`）
 1. `world.py`：化学场演化 + 源耗尽（先写 `assert not np.isnan(...)` 这类检查点）
 2. `body.py`：连续位置/朝向 + 双线性采样 + 撞墙反射
 3. `genome.py`：7→8→5 前向传播，先只打印「基因改了什么」
